@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Finger Tapping",
-  "description": "An example functional near-infrared spectroscopy (fNIRS) dataset formatted according to the Brain Imaging Data Structure (BIDS) specification. The dataset contains motor cortex hemodynamic responses from 5 participants during a finger tapping task, with measurements acquired using a NIRx device. This dataset serves as a reference implementation for fNIRS-BIDS conversion and demonstrates proper data organization and metadata documentation for functional neuroimaging studies.",
-  "methods_description": "Participants performed a finger tapping task consisting of left thumb-to-finger tapping, right thumb-to-finger tapping, or control conditions, each lasting 5 seconds and cued by an auditory stimulus. fNIRS sensors were positioned over the motor cortex with short channels attached to the scalp. Data were acquired using a NIRx device and converted to BIDS format using MNE-BIDS.",
+  "description": "An example functional near-infrared spectroscopy (fNIRS) dataset from five participants performing a finger tapping task, formatted according to the BIDS fNIRS specification. Participants tapped their left or right thumb to their fingers, or rested as a control, in response to auditory cues while sensors covered the motor cortex. The dataset demonstrates BIDS storage and conversion of NIRx recordings using MNE-BIDS.",
+  "methods_description": "fNIRS recordings were acquired with a NIRx device using sensors placed over the motor cortex, plus short channels attached to the scalp. Participants tapped their left thumb to fingers, their right thumb to fingers, or did nothing (control). Each 5-second tapping period was prompted by an auditory cue. Data were converted to SNIRF and then to BIDS using MNE-BIDS.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -17,28 +17,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "motor cortex"
-    },
-    {
       "term": "finger tapping"
     },
     {
-      "term": "hemodynamics"
+      "term": "motor cortex"
     },
     {
       "term": "BIDS"
     },
     {
-      "term": "neuroimaging"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "hemoglobin"
-    },
-    {
-      "term": "oxygenation"
-    },
-    {
-      "term": "NIRx"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -48,14 +41,9 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=nm000175",
+      "identifier": "https://nemar.org/dataset/nm000175",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.82901/nemar.nm000175",
-      "identifier_type": "DOI",
-      "relation_type": "IsVersionOf"
     }
   ],
   "resource_type_general": "Dataset",
@@ -64,7 +52,7 @@
     "nirs"
   ],
   "sizes": [
-    "49.7 MB (6 files)"
+    "47.39 MB (6 files)"
   ],
   "formats": [
     ".json",
